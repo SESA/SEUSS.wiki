@@ -1,0 +1,1 @@
+Seuss vs container page density: Booting js interpreter costs a lot of write page faults (10s of ks). If containers are unable to share this, we have a win there.
